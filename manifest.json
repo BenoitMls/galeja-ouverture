@@ -1,0 +1,9 @@
+{
+  "id": "galeja-ouverture",
+  "name": "Galeja — première ouverture",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.4",
+  "description": "La première ouverture d'une fiche encore À traiter écrit galeja_statut à En cours. Ne coche rien. Ne touche pas une fiche déjà Traitée.",
+  "author": "Galeja",
+  "isDesktopOnly": false
+}
